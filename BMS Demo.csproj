@@ -32,6 +32,9 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>IPC.ico</ApplicationIcon>
+  </PropertyGroup>
   <ItemGroup>
     <Reference Include="BACnet, Version=1.0.30.0, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>packages\BACnet.Core.1.0.30\lib\net462\BACnet.dll</HintPath>
@@ -167,6 +170,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\icons8-toggle-on-96.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="IPC.ico" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
